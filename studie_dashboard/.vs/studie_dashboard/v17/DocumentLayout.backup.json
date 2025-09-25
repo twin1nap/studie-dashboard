@@ -1,10 +1,32 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\joran\\Documents\\GitHub\\studie_dashboard\\",
+  "WorkspaceRootPath": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\studie_dashboard\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B837EEC0-5D18-4AA7-9BBE-DD5A84853CE3}|studie_dashboard.csproj|c:\\users\\joran\\documents\\github\\studie_dashboard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{B837EEC0-5D18-4AA7-9BBE-DD5A84853CE3}|studie_dashboard.csproj|c:\\users\\joran\\documents\\github\\studie-dashboard\\studie_dashboard\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B837EEC0-5D18-4AA7-9BBE-DD5A84853CE3}|studie_dashboard.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B837EEC0-5D18-4AA7-9BBE-DD5A84853CE3}|studie_dashboard.csproj|c:\\users\\joran\\documents\\github\\studie-dashboard\\studie_dashboard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B837EEC0-5D18-4AA7-9BBE-DD5A84853CE3}|studie_dashboard.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B837EEC0-5D18-4AA7-9BBE-DD5A84853CE3}|studie_dashboard.csproj|c:\\users\\joran\\documents\\github\\studie-dashboard\\studie_dashboard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{B837EEC0-5D18-4AA7-9BBE-DD5A84853CE3}|studie_dashboard.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B837EEC0-5D18-4AA7-9BBE-DD5A84853CE3}|studie_dashboard.csproj|c:\\users\\joran\\documents\\github\\studie-dashboard\\studie_dashboard\\cursus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B837EEC0-5D18-4AA7-9BBE-DD5A84853CE3}|studie_dashboard.csproj|solutionrelative:cursus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B837EEC0-5D18-4AA7-9BBE-DD5A84853CE3}|studie_dashboard.csproj|c:\\users\\joran\\documents\\github\\studie-dashboard\\studie_dashboard\\cursus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B837EEC0-5D18-4AA7-9BBE-DD5A84853CE3}|studie_dashboard.csproj|solutionrelative:cursus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{750AB741-D937-4B16-A2C1-1A14DAD6EB20}|..\\ClassLibraryDB\\ClassLibraryDB.csproj|c:\\users\\joran\\documents\\github\\studie-dashboard\\classlibrarydb\\data\\studie dashbaord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{750AB741-D937-4B16-A2C1-1A14DAD6EB20}|..\\ClassLibraryDB\\ClassLibraryDB.csproj|c:\\users\\joran\\documents\\github\\studie-dashboard\\classlibrarydb\\model\\voortgang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +41,91 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\joran\\Documents\\GitHub\\studie_dashboard\\Form1.cs",
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\studie_dashboard\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\studie_dashboard\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAArwA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T09:48:22.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\studie_dashboard\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Users\\joran\\Documents\\GitHub\\studie_dashboard\\Form1.cs [Design]",
+              "ToolTip": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\studie_dashboard\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAArwCsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:37:53.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\studie_dashboard\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\studie_dashboard\\Form1.cs [Design]",
               "RelativeToolTip": "Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-24T09:33:20.789Z",
               "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "cursus.cs",
+              "DocumentMoniker": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\studie_dashboard\\cursus.cs",
+              "RelativeDocumentMoniker": "cursus.cs",
+              "ToolTip": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\studie_dashboard\\cursus.cs",
+              "RelativeToolTip": "cursus.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:18:45.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "cursus.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\studie_dashboard\\cursus.cs",
+              "RelativeDocumentMoniker": "cursus.cs",
+              "ToolTip": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\studie_dashboard\\cursus.cs [Design]",
+              "RelativeToolTip": "cursus.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:13:33.002Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "studie dashbaord.cs",
+              "DocumentMoniker": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\ClassLibraryDB\\data\\studie dashbaord.cs",
+              "RelativeDocumentMoniker": "..\\ClassLibraryDB\\data\\studie dashbaord.cs",
+              "ToolTip": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\ClassLibraryDB\\data\\studie dashbaord.cs",
+              "RelativeToolTip": "..\\ClassLibraryDB\\data\\studie dashbaord.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAArwDsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T09:39:38.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "voortgang.cs",
+              "DocumentMoniker": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\ClassLibraryDB\\model\\voortgang.cs",
+              "RelativeDocumentMoniker": "..\\ClassLibraryDB\\model\\voortgang.cs",
+              "ToolTip": "C:\\Users\\joran\\Documents\\GitHub\\studie-dashboard\\ClassLibraryDB\\model\\voortgang.cs",
+              "RelativeToolTip": "..\\ClassLibraryDB\\model\\voortgang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T09:49:20.267Z",
+              "EditorCaption": ""
             }
           ]
         }
